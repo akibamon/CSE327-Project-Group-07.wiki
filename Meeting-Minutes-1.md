@@ -12,7 +12,6 @@ End Time: 10.45 pm.
 1. The next 1 week, team will work on coding standards (camelCase and Sentence case).
 2. Team will work on JAVA programming language.
 3. We have distributed our work among team members.
-4. We will also include individual use cases for every feature.
 
 ### Actions
 
