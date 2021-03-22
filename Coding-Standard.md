@@ -15,7 +15,7 @@ Sentence case is often used for the easy writing like when a programmer is typin
 
 ## Indentation
 A new Java programmer must master the concept of "indentation" in Java. Indentation is used to make our code readable to other users, easier to edit, display how the braces match up and show the logic of the program in an organized fashion.
-### for example:
+### For example:
 `package exlcode;`
 
 `public class IndentationExample {`
@@ -82,7 +82,7 @@ A comment is denoted by // at the beginning of the line. Those two characters (/
 
 ## Declaring Classes
 Everything that a program accomplishes is outlined between the first brace and the final brace of the class. The line public static void main (String[] args) show where the program starts running.
-### for example:
+### For example:
 `package exlcode;`
  
 `public class ClassExample {` 
