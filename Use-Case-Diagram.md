@@ -1,0 +1,1 @@
+[Use Case Diagram](https://online.visual-paradigm.com/app/diagrams/#diagram:proj=0&type=UseCaseDiagram)
