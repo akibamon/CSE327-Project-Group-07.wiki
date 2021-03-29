@@ -60,3 +60,36 @@ So that, I can keep the hospital’s pharmacy department up to date and can give
  *   To maintain the drug inventory, pharmacist will be able to negotiate price, will set up a partnership with other organizations to decrease costs 
  *   and will utilize the drug program.
  *   Pharmacist can add the purchasing of the drugs according to the needs.
+
+***
+### As an Insurance Officer:
+
+As an insurance verifier I want to check patient insurance for the treatment, so that patient admission will be easier.
+
+### Confirmation/ Acceptance:
+
+ *   Insurance officer will collect primary information from administration.
+ *   Insurance officer will check the current balance of user.
+ *   Insurance officer can get the balance amount from administration.
+ *   The insurance officer will collect the tax amount of the user.
+ *   The insurance officer calculate the yearly income.
+ *   Insurance officer will offer the bank’s name to insurance user.
+ *   Insurance officer can give others financial information of hospital to user.
+
+***
+### As a Membership officer:
+
+As a membership officer I have some responsibility to provide good facilities to our hospital members.so I want to do some following tasks.
+
+### Confirmation/Acceptance:
+
+ *   The officer will collect the patient primary information from administration.
+ *   The officer will collect the visited doctor name or doctor’s id to be a member of this hospital.
+ *   The officer will provide two type of membership, one is premium membership and other is regular membership.
+
+**Premium Membership:** User provide membership fee for life time membership, user will get up to 15% discount. (If user has more than 6 lac per year income, system will give automatic membership offer to user for opening a premium membership account.)
+
+**Regular Membership:** user membership fee is Free. And for the Time Constant, membership expiration date will be added with this feature. User will get up to 10% discount.
+
+ *   The officer will provide the membership card or pin number to patient.
+ *   The officer will provide a card with written facilities information for a member. 
