@@ -62,6 +62,32 @@ So that, I can keep the hospital’s pharmacy department up to date and can give
  *   Pharmacist can add the purchasing of the drugs according to the needs.
 
 ***
+### As a Head nurse:
+
+As a Head nurse I want to update patient history, patient status and patient check out.
+
+### Confirmation/Acceptance:
+
+  *  Head nurse can update the patient health history.
+  *  Head nurse can edit the patient current situation.
+  *  Head nurse can update the patient name and id.
+  *  Head nurse can update patient admitted date and discharge date.
+  *  Head nurse can edit the patient's doctor follow up time.
+
+***
+### As a Patient:
+
+As a patient I want to manage the appointment, choose the doctor and appointment reminder.
+
+### Confirmation/Acceptance:
+
+  * Patient can manage an appointment.
+  * Patient can choose doctor from the doctor list.
+  * Patient can set a reminder for the appointment.
+  * Patient can cancel any appointment with a certain period of time.
+  * Patient can add the medicines prescribed by the doctor.
+
+***
 ### As an Insurance Officer:
 
 As an insurance verifier I want to check patient insurance for the treatment, so that patient admission will be easier.
