@@ -1,18 +1,16 @@
 # We are using JUnit as our unit testing tool.
 ### How to use JUnit testing tool:
 
-1. Add a folder called "tests" to your project.
+* Step 1: Download JUnit Archive
+Download a JUnit jar based on the operating system you have on your system.
 
-2. Right-click your project and select Properties.
+* Step 2: Set Eclipse Environment
+Open eclipse → right click on project and click on property > Build Path > Configure Build Path and add the junit-4.10.jar in the libraries using the button Add External Jar. We assume that your Eclipse has inbuilt JUnit plugin. If it is not available in C:\>eclipse\plugins directory, then you can download it from JUnit Plugin. Unzip the downloaded zip file in the plugin folder of the Eclipse. Finally restart Eclipse.
 
-3. Select Sources.
+* Step 3: Verify JUnit installation in Eclipse
+Create a project for example, TestJunit in Eclipse at any location. Then create a class MessageUtil to test in the project. Create a test class TestJunit in the project. Finally, right click the program and run as JUnit to verify the output of the program. Verify the result.
 
-4. Under Test Package Folders, click the Add Folder button, and select the "tests" folder.
-
-5. Right clicking a file + Tools > Create JUnit Tests.
-
-6. Once a test is created, right-clicking a file + Test File runs the test.
-
+   
 ### Advantages:
 
 1. Enables writing test cases while developing the software that helps test early and detect issues.
