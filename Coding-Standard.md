@@ -18,7 +18,7 @@ A new Java programmer must master the concept of "indentation" in Java. Indentat
 ### For example:
 `package exlcode;`
 
-`public class IndentationExample {`
+`public class indentationExample {`
 
 
 `public static void main(String[] args) {`
@@ -52,7 +52,7 @@ In Java, there are keywords that are reserved for the use of Java functions or o
 
 `package exlcode;`
 
-`public class ReservedWordsExample {`
+`public class reservedWordsExample {`
 
 `public static void main(String[] args) {`
 
@@ -72,7 +72,7 @@ A comment is denoted by // at the beginning of the line. Those two characters (/
 
 `package exlcode;`
 
-`public class CommentsExample {`
+`public class commentsExample {`
 
 `/* Comment Block`
 
@@ -85,11 +85,11 @@ Everything that a program accomplishes is outlined between the first brace and t
 ### For example:
 `package exlcode;`
  
-`public class ClassExample {` 
+`public class classExample {` 
 
 `private static String exampleVariable;`
 
-`public ClassExample(String exampleVariable){`
+`public classExample(String exampleVariable){`
  
 `this.exampleVariable = exampleVariable;`
 
@@ -99,7 +99,7 @@ To the main method in the class, more methods that have other functions can exis
 ### For example:
 `package exlcode;`
 
-`public class MethodExample {`
+`public class methodExample {`
 
 `public static int exampleVariableOne = 5;`
 
